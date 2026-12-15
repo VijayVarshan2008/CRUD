@@ -1,5 +1,5 @@
 # EX.No: 03 DEVELOP A DJANGO-BASED CRUD APPLICATION
-## Date:
+## Date: 14/112/2026
 ## AIM
 
 To develop a Django-based web application that performs CRUD (Create, Read, Update, and Delete) operations on student records.
@@ -148,6 +148,7 @@ urlpatterns = [
 
 ## OUTPUT
 
+<img width="1917" height="866" alt="image" src="https://github.com/user-attachments/assets/437aef67-b359-4595-be02-e5ea39897b21" />
 
 
 ## RESULT
