@@ -33,14 +33,14 @@ class Student(models.Model):
         return self.name
 ```
 students/admin.py
-
+```
 from django.contrib import admin
 from .models import Student
 
 admin.site.register(Student)
 ```
 students/urls.py
-
+```
 
 from django.urls import path
 from . import views
@@ -53,7 +53,7 @@ urlpatterns = [
 ]
 ```
 student/views.py
-
+```
 
 from django.shortcuts import render, redirect, get_object_or_404
 from django.contrib import messages
@@ -121,7 +121,7 @@ def delete_student(request, id):
     return redirect('student_list')
 ```
 StudentManagemnt/settings.py
-
+```
 INSTALLED_APPS = [
     'django.contrib.admin',
     'django.contrib.auth',
@@ -135,7 +135,7 @@ INSTALLED_APPS = [
 
 ```
 StudentManagment/urlss.py
-
+```
 from django.contrib import admin
 from django.urls import path, include
 
